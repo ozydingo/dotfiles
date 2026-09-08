@@ -1,6 +1,6 @@
-.PHONY: install shell git brew activate
+.PHONY: install shell git brew activate ghostty
 
-install: shell git brew
+install: shell git brew ghostty
 
 shell:
 	mkdir -p $(HOME)/script/functions
@@ -23,6 +23,10 @@ git:
 
 brew:
 	cp home/Brewfile $(HOME)/Brewfile
+
+ghostty:
+	mkdir -p $(HOME)/.config/ghostty
+	cp home/.config/ghostty/config $(HOME)/.config/ghostty/config
 
 activate: shell
 	source $(HOME)/.zlogin

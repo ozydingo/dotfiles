@@ -1,0 +1,4 @@
+# Managed by dotfiles repo (see Makefile `ghostty` target).
+# Edit here, then run `make ghostty` to apply — don't edit ~/.config/ghostty/config directly.
+
+font-size = 18
