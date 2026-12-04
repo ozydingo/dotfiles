@@ -7,6 +7,17 @@
 	enabled = true
 [merge]
 	conflictstyle = diff3
+# GitHub over HTTPS with gh-managed tokens instead of SSH keys, whose public halves are published
+[url "https://github.com/"]
+	insteadOf = git@github.com:
+	insteadOf = ssh://git@github.com/
+# Empty helper clears inherited helpers (e.g. osxkeychain) so gh is the only one for GitHub
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential
 [alias]
   # Show an alias
   alias="!f() { git config alias.$1; }; f"
